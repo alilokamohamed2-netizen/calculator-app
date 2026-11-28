@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #0f172a; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
+.calculator { width: 100%; max-width: 360px; background: #1e293b; border-radius: 24px; padding: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.4); }
+.display { background: #0f172a; color: #fff; border-radius: 16px; padding: 18px; text-align: right; margin-bottom: 18px; min-height: 95px; display: flex; flex-direction: column; justify-content: space-between; overflow-x: auto; }
+.previous { color: #94a3b8; font-size: 16px; min-height: 22px; }
+.current { font-size: 36px; font-weight: bold; }
+.buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.btn { background: #334155; color: #fff; border: none; border-radius: 16px; padding: 18px 0; font-size: 20px; font-weight: bold; cursor: pointer; transition: 0.15s; }
+.btn:active { transform: scale(0.95); }
+.btn.func { background: #475569; color: #38bdf8; }
+.btn.op { background: #2563eb; color: #fff; }
+.btn.zero { grid-column: span 2; }
+.btn.equals { background: #16a34a; color: #fff; }

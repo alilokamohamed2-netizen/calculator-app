@@ -1,0 +1,16 @@
+{
+    "name": "آلة حاسبة",
+    "short_name": "حاسبة",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#1e293b",
+    "icons": [
+      {
+        "src": "https://cdn-icons-png.flaticon.com/512/1011/1011812.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
